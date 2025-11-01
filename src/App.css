@@ -1,0 +1,96 @@
+.contents {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: var(--light);
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: var(--black);
+
+  text-transform: uppercase;
+}
+.description {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+}
+.count-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  /* flex-direction: column; */
+  gap: 20px;
+
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+.box {
+  padding: 20px;
+  box-sizing: border-box;
+  border-radius: 10px;
+
+  width: calc(100% / 2 - 20px);
+
+  background: var(--white);
+}
+
+.sub-tit {
+  font-size: 1.2rem;
+  letter-spacing: -0.54px;
+  color: var(--black);
+  font-weight: 600;
+
+  margin-bottom: 16px;
+}
+.box:nth-of-type(3) input {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  font-size: 1rem;
+
+  margin-bottom: 5px;
+
+  border-radius: 10px;
+  border: 1px solid var(--sub);
+}
+.box:last-of-type button {
+  width: 100% !important;
+}
+button {
+  background: var(--white);
+  border: 1px solid var(--sub);
+  border-radius: 10px;
+  padding: 12px 24px;
+  box-sizing: border-box;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--black);
+  cursor: pointer;
+  transition: background 0.3s ease;
+
+  width: calc(100% / 2 - 10px);
+}
+button + button {
+  margin-left: 20px;
+}
+
+button:hover {
+  background: var(--sub);
+  color: var(--white);
+}
+
+/*******************************************************************************
+    @media  ~980px               
+*******************************************************************************/
+@media all and (max-width: 980px) {
+  .box {
+    width: 100%;
+    padding: 15px;
+  }
+}
